@@ -1,0 +1,110 @@
+/* Colors */
+:root {
+  --primary: #008c85;
+  --secondary: #e4efee;
+  --highlight: #8c6300;
+  --text: #0c332f;
+  --bg: #f1fbf6;
+}
+
+/* General */
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 20px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container h1 {
+  color: var(--primary);
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 36px;
+}
+
+/* Search box */
+.search-box {
+  margin: 20px 0;
+}
+.search-box label {
+  font-weight: bold;
+  color: var(--primary);
+  display: block;
+  margin-bottom: 5px;
+}
+.search-box input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.search-box button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-left: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.search-box button:hover {
+  background: var(--highlight);
+}
+
+/* Desktop Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+table th {
+  background: var(--secondary);
+  color: var(--primary);
+}
+
+/* Mobile View */
+.mobile {
+  display: none;
+}
+.mobile .card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  background: white;
+}
+.mobile .card h3 {
+  color: var(--primary);
+  margin: 0;
+  font-size: 20px;
+}
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.nav-buttons button {
+  background: var(--primary);
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.nav-buttons button:hover {
+  background: var(--highlight);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .desktop { display: none; }
+  .mobile { display: block; }
+  .container h1 {
+    font-size: 36px;
+    line-height: 36px;
+  }
+}

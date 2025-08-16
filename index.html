@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savings Accounts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Savings accounts</h1>
+
+    <!-- Search Section -->
+    <div class="search-box">
+      <label for="search">Product search</label>
+      <input type="text" id="search" placeholder="Search for a product">
+      <button onclick="filterProducts()">Search</button>
+    </div>
+
+    <!-- Desktop Table -->
+    <table id="accountsTable" class="desktop"></table>
+
+    <!-- Mobile View -->
+    <div id="accountsMobile" class="mobile">
+      <div id="mobileCard"></div>
+      <div class="nav-buttons">
+        <button onclick="prevProduct()">&lt; Prev</button>
+        <button onclick="nextProduct()">Next &gt;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
